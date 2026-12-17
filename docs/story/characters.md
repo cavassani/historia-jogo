@@ -1,45 +1,24 @@
-````markdown
-# Personagens Detalhados do Jogo: Ecos do Silêncio
 
-Esta seção detalha os personagens centrais, suas motivações, papéis no universo e sua inspiração cultural, mesclando a rica cultura árabe com o ambiente pós-cataclismo.
+28: ### 👑 Alto Comandante: Damon (O Profeta do Purgatório)
+... (Conteúdo existente até o fim) ...
+45: ````
 
-## I. Aliados e Resistência (The Free People)
+### ⚔️ Nova Seção: NPCs de Profundidade
 
-### 🗡️ O Protagonista: Zahir (O Guardião de Damasco)
-*   **Papel:** O Herói, o guerreiro da resistência.
-*   **Detalhes:** Zahir é descendente da antiga linhagem de guardiões de Damasco, uma cidade lendária em sua cultura. Ele carrega o peso da memória de sua família. Não é apenas um combatente, mas um guardião de códigos e saberes. Ele luta por mais do que um planeta; luta pelo direito à memória de seu povo.
-*   **Traço Cultural:** Sua disciplina de combate e seu uso da cimitarra (arma histórica associada ao Oriente Médio) são reflexos de uma tradição marcial quase perdida, combinando força tribal com elegância acadêmica.
-*   **Motivação:** Restaurar a verdade e o contato, honrando o legado de seu clã.
+#### ⚪ **O Neutral: Xylos (O Tece-Fios de Bio-Tecnologia)**
+*   **Papel:** Mecanismo de informação. Xylos não é aliado nem vilão, mas um catalisador de conhecimento. Ele sabe *como* a bio-tecnologia antiga funciona, mas exige um preço altíssimo para compartilhar qualquer dado.
+*   **Detalhes:** Um ser misterioso que reside nos limites dos complexos subterrâneos. Xylos não usa tecnologia, mas é *feito* dela. Ele consegue "ler" as falhas estruturais e as ressonâncias energéticas do planeta. Ele é o único capaz de mapear as fontes de energia bio-tecno.
+*   **Traço Cultural:** Sua aparência é indefinida, mas ele veste tecidos e acessórios feitos de fungos bioluminescentes e partes orgânicas, lembrando padrões geométricos de tatuagens antigas. Ele representa o **conhecimento orgânico e esquecido**.
+*   **Motivação:** A sobrevivência do conhecimento em si. Ele busca estabilizar o ecossistema de informação, sem se importar se isso salvará ou destruirá a espécie.
 
-### 👩‍🔧 Lyra (A Tecelã de Saberes)
-*   **Papel:** A Mentora e Historiadora da resistência.
-*   **Detalhes:** Uma erudita de alguma tribo nômade, Lyra foi uma bibliotecária antes do Grande Silêncio. Ela é a principal guardiã dos registros escritos e da história oral. É sábia, mas pessimista quanto à natureza humana.
-*   **Traço Cultural:** Sua sabedoria é comparada às estrelas do deserto, e ela se comunica com metáforas complexas baseadas em mitos e textos antigos. Ela representa a **sabedoria acadêmica** sobre a força militar.
-*   **Motivação:** Preservar o conhecimento humano antes que ele se perca totalmente no deserto.
+#### 🗡️ **Antagonista Menor: Os Saqueadores (The Scrappers)**
+*   **Papel:** A ameaça ambiental e moral. Não são um grupo organizado, mas uma horda caótica de saqueadores que vivem nas ruínas mais perigosas. Eles representam a perda da moralidade humana sob pressão.
+*   **Detalhes:** Adaptados para a escassez, eles são expertíssimos em caçar e extrair componentes tecnológicos sem o devido respeito ou conhecimento de seu propósito. Eles são perigosos tanto em combate quanto em sabotagem, pois atacam qualquer fonte de energia que pareça valiosa.
+*   **Traço Cultural:** Usam sucata e partes de outras máquinas em seus trajes e armas, criando uma estética de ferro enferrujado e desperdício. Sua caça é brutal, guiada apenas pela necessidade imediata.
+*   **Motivação:** Sustentar a vida a qualquer custo. Seu objetivo é o acúmulo material, tornando-os o obstáculo de "sobrevivência básica" do jogador em áreas de alta dificuldade.
 
-### ⚙️ Kael (O Forjador das Areias)
-*   **Papel:** O Artesão, o engenheiro e *craftsman*.
-*   **Detalhes:** Um gênio recluso que opera nos antigos bunkers subterrâneos. Kael não é um lutador, mas sua capacidade de fazer tecnologia funcionar de novo é vital. Ele usa minerais raros e componentes tecnológicos recuperados para criar *upgrades* e armadilhas.
-*   **Traço Cultural:** Sua oficina é um microcosmo de Alexandria na antiguidade, onde conhecimento e matéria-prima se encontram. Ele representa o **domínio prático** e a engenharia.
-*   **Motivação:** Reconstruir a civilização a partir das peças, sem o domínio dos Guardiões.
-
-## II. Antagonistas e Controle (The Guardians of the Veil)
-
-### 👑 Alto Comandante: Damon (O Profeta do Purgatório)
-*   **Papel:** Vilão Principal, líder dos Guardiões.
-*   **Detalhes:** Ex-cientista e estrategista brilhante. Damon não é cruel por sadismo, mas por um senso distorcido de *necessidade*. Ele acredita que o contato externo é um erro cósmico que levará a uma nova aniquilação. Sua visão é uma utopia isolacionista e totalitária.
-*   **Traço Cultural:** Ele veste-se com uma ostentação de poder que remete a sultões ou vizires, combinando vestes ricas com o aparato militar tecnológico. Ele usa a retórica e o medo para justificar o controle.
-*   **Motivação:** Manter a humanidade segura do perigo "galáctico" pagando o preço da liberdade e da verdade.
-
-### 🤖 Executor: Seraphis (A Disciplina de Ferro)
-*   **Papel:** O Músculo, o agente de combate perfeito.
-*   **Detalhes:** Um guerreiro cuja família era parte da antiga guarda real. Seraphis foi "atualizado" pelos Guardiões com armaduras e sistemas de controle neuromuscular robóticos avançados. Ele representa a perda da alma em nome da eficiência militar.
-*   **Traço Cultural:** Sua postura é rigidamente militar, quase desumanizada, contrastando com a fluidez acrobática de Zahir. Ele incorpora a ideia de que a ordem absoluta é superior à vida caótica.
-*   **Motivação:** Cumprir a ordem e manter a estrutura de poder dos Guardiões a qualquer custo.
-
-### 🔮 Arquivista: Cygnus (A Guardiã dos Segredos)
-*   **Papel:** Manipuladora de informações, vilã de apoio.
-*   **Detalhes:** Ela foi uma das bibliotecárias mais brilhantes, mas seu trauma (talvez a perda de um amado durante o cataclismo) a fez acreditar que todo conhecimento é uma maldição, um buraco negro de dor. Ela armazena e manipula dados e enigmas para manter o controle.
-*   **Traço Cultural:** Seu vestuário é sutil, mas opulento, repleto de símbolos geométricos e escrita em línguas mortas. Ela é a personificação do **conhecimento aprisionado**.
-*   **Motivação:** Impedir que qualquer conhecimento seja usado de forma irresponsável novamente, aprisionando a verdade em dados inacessíveis.
-````
+#### 🔮 **Guardião da Verdade: A Mãe da Linha (The Line Mother)**
+*   **Papel:** Antagonista/Pivô da Lore. É a personificação viva da verdade sobre o Silêncio. Ela é a guardiã da memória mais profunda e da chave para entender o propósito do Cataclismo.
+*   **Detalhes:** Um ser antigo, talvez geneticamente ligado à bio-tecnologia do planeta. Ela é a única que se lembra *da causa* do desligamento. Seu poder não está em armas, mas em manipular a percepção da realidade, forçando os personagens a confrontar suas próprias falhas e medos.
+*   **Traço Cultural:** Ela se manifesta como uma figura maternal imponente, envolta em seda e ornamentos feitos de fibras que parecem cristalizar memórias. Ela é a síntese da sabedoria milenar e da frieza biológica.
+*   **Motivação:** Forçar a espécie a lembrar-se da sua responsabilidade. Ela quer que os descendentes entendam que o controle absoluto é sempre o caminho mais rápido para a catástrofe.

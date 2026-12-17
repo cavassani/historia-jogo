@@ -2,7 +2,7 @@
 # Ambientação e História
 
 ## O Planeta e a Civilização
-O planeta, outrora um centro de civilização avançada, foi atingido por um cataclismo global, evento que se tornou conhecido como o **Grande Silêncio**. Este evento não apenas destruiu as redes de comunicação globais, mas também engendrou tempestades eletromagnéticas permanentes em órbita, criando uma barreira intransponível para qualquer nave externa.
+O planeta, outrora um centro de civilização avançada, foi atingido por um cataclismo global, evento que se tornou conhecido como o **Grande Silêncio**. Este evento não apenas destruiu as redes de comunicação globais, mas também iniciou um ciclo de inatividade tecnológica, um estado que os sobreviventes chamam de "Grande Silêncio". É mais provável que este não tenha sido um desastre, mas um desligamento forçado, uma espécie de hibernação planetária.
 
 Hoje, a humanidade sobrevive em comunidades fragmentadas, reconstruindo-se em um ambiente árido e desértico. A arquitetura predominante é uma fusão dramática de estilos que remetem a culturas árabes e orientais do passado, adaptando-se à escassez de recursos e à necessidade de defesa.
 
