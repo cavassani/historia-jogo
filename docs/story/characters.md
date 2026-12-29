@@ -57,7 +57,7 @@ Indivíduos ou facções que representam as ameaças mais significativas ao prot
 ## 🧩 NPCs Secundários (Informação de Lore)
 
 *   **Guardiões do Véu:** A facção dominante e opressora. Detêm o monopólio de tecnologias avançadas e utilizam o medo do exterior para manter seu domínio.
-*   **Cygnus:** Um ex-membro dos Guardiões que se voltou para a resistência, buscando a verdade de fora da ordem estabelecida.
+
 *   **Seraphis:** Uma figura enigmática dos Guardiões, ligada ao controle de áreas estratégicas e à repressão de informações.
 *   **Damon:** (Já listado acima)
 

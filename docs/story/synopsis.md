@@ -4,7 +4,7 @@
 **Título Provisório:** Ecos do Silêncio (Echoes of Silence)
  
 **Gênero:** Ação, Plataforma, RPG (Estilo 8-bit/Castlevania)
-**Plataforma:** (A ser definido)
+**Plataforma:** Godot 4 com C#, jogo simples estilo NES, pixel art 8-bit
  
 **Resumo:**
 Em um mundo desértico, há milênios após um cataclisma global conhecido como "Grande Silêncio", a humanidade sobrevive em ruínas. A sociedade está fragmentada e sob o domínio opressor dos Guardiões do Véu.

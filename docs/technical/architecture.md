@@ -5,7 +5,7 @@ O jogo deve ser desenvolvido como um motor de jogo 2D robusto, idealmente utiliz
 
 ## Stack Sugerida
 *   **Motor:** Godot 4 com C#, jogo simples estilo NES, pixel art 8-bit (configurado para 2D). Godot é preferível por sua leveza e foco em 2D.
-*   **Linguagem:** C# (para Unity) ou GDScript/C++ (para Godot).
+*   **Linguagem:** C# (Godot) ou GDScript/C++ (Godot).
 *   **Arte:** Pixel Art em resolução baixa (estilo 8-bit) para manter a estética retro desejada.
 
 ## Estrutura Modular

@@ -1,10 +1,10 @@
 
 Read file docs/story/villains.md, lines 1-50
 1: 
-2: 2: # Personagens Principais
+2: # Personagens Principais
 3: 3: 
 4: 4: ## O Protagonista: [Nome do Herói]
-5: **Origem:** Guerreiro da resistência, membro da antiga e falida linhagem guardiã da tecnologia planetária. Sua família não apenas utilizava a tecnologia, mas era responsável por seu ciclo de manutenção e comunicação.
+**Origem:** Guerreiro da resistência, membro da antiga e falida linhagem guardiã da tecnologia planetária. Sua família não apenas utilizava a tecnologia, mas era responsável por seu ciclo de manutenção e comunicação.
 6: 6: **Habilidades:**
 7: *   **Mestre Espadachim:** Combate fluído e letal com a cimitarra (armamento primário). Seu estilo de luta combina a precisão acrobática com golpes de força brutal.
 8: 8: *   **Polímata da Sobrevivência:** Possui vasto conhecimento em sobrevivência, navegação em ambientes desérticos, primeiros socorros e várias artes marciais históricas.
