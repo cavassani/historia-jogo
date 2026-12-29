@@ -1,4 +1,4 @@
-````markdown
+`
 # Decisões Técnicas e Design
 
 Esta seção consolida as decisões que moldaram a jogabilidade e a implementação técnica.
@@ -18,4 +18,4 @@ Esta seção consolida as decisões que moldaram a jogabilidade e a implementaç
 ## 4. Gerenciamento de Estado (State Management)
 **Decisão:** Usar um sistema de *event bus* ou *event dispatcher*.
 **Justificativa:** Um jogo com tantas interações complexas (combate, progressão, *lore*, automações) exige que diferentes sistemas possam se comunicar sem acoplamento direto, tornando o código mais limpo e fácil de escalar.
-````
+`

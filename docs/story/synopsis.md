@@ -1,13 +1,14 @@
-````markdown
+
 # Sinopse do Jogo
-
+ 
 **Título Provisório:** Ecos do Silêncio (Echoes of Silence)
-
+ 
 **Gênero:** Ação, Plataforma, RPG (Estilo 8-bit/Castlevania)
 **Plataforma:** (A ser definido)
-
+ 
 **Resumo:**
-Em um mundo desértico, há milênios após um cataclisma global conhecido como "Grande Silêncio", a humanidade sobrevive em ruínas. A sociedade está fragmentada, controlada por uma facção opressora, os Guardiões do Véu, que monopolizam os artefatos tecnológicos e mantêm o planeta sob controle. O jogador assume o papel de [Nome do Herói], um guerreiro da resistência, descendente de uma antiga linhagem guardiã.
+Em um mundo desértico, há milênios após um cataclisma global conhecido como "Grande Silêncio", a humanidade sobrevive em ruínas. A sociedade está fragmentada e sob o domínio opressor dos Guardiões do Véu.
 
-Lutando com maestria em uma cimitarra e acompanhado por um vasto conhecimento de combate, o objetivo é derrubar os Guardiões, recuperar o conhecimento perdido sobre a tecnologia planetária e restabelecer o contato com o universo exterior, desvendando os mistérios por trás do colapso civilizacional. Cada fase é uma jornada de ação intensa, pontuada por cenas narrativas que revelam a verdade por trás da opressão e o poder latente do planeta.
-````
+A jornada do jogador é moldada pela escolha de sua *persona*: **[Herói 1]**, mestre da cimitarra e da agilidade; ou **Orun**, o lança, guardião das rotas e da precisão à distância. Ambos descendem da resistência contra os Guardiões do Véu, mas com filosofias diferentes sobre como a humanidade deve ser salvada.
+
+Lutando com maestria em combate e desvendando mistérios em diferentes estilos de luta, o objetivo é derrubar os Guardiões, recuperar o conhecimento perdido e descobrir se o contato com o universo exterior trará redenção, ou se apenas um novo cataclismo.

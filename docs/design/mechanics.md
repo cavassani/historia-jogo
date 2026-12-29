@@ -1,4 +1,4 @@
-````markdown
+`
 # Mecânicas de Jogo (O Sistema de Progressão)
 
 ## Sistema RPG
@@ -16,4 +16,4 @@ O progresso do herói é baseado em experiência (EXP). Ao derrotar inimigos e c
     *   **Lança de Campo:** Distância de combate aprimorada.
     *   **Pó de Movimento:** Permite habilidades acrobáticas temporárias (ex: saltos duplos avançados).
 3. **Sistema de *Crafting*:** O Artesão (Kael) permite que o jogador crie ou aprimore itens secundários usando componentes raros coletados nas ruínas.
-````
+`

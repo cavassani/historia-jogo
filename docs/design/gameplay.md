@@ -1,4 +1,4 @@
-````markdown
+`
 # Conceito Geral do Jogo
 
 Um jogo de Ação/Plataforma 2D em estilo 8-bits, evocando a sensação clássica de Castlevania e a progressão de aventura de Ninja Gaiden. A jogabilidade é baseada na exploração, combate acrobático e resolução de quebra-cabeças tecnológicos.
@@ -11,4 +11,4 @@ Um jogo de Ação/Plataforma 2D em estilo 8-bits, evocando a sensação clássic
 
 ## Objetivo
 Guiar o herói desde um guerreiro resistente até um salvador que deve unir o passado tecnológico com a capacidade de resiliência do povo, enfrentando o medo que tenta apagar a memória da humanidade.
-````
+`

@@ -1,5 +1,5 @@
-````markdown
-# Combate e Combate
+`
+# Combate
 
 ## Estilo de Combate
 O combate deve ser tático e baseado em gerenciamento de recursos, seguindo a estrutura de *Action RPG* de plataforma 2D (Estilo Blasphemous/Castlevania). O foco deve ser o equilíbrio entre ataque e defesa, forçando o jogador a pensar taticamente sobre cada movimento.
@@ -19,4 +19,4 @@ Os chefes (Damon, Seraphis, Cygnus) devem ser testes de múltiplas variáveis:
 *   **Fase 1:** Teste de *Stamina* e *Timing* (Ex: Seraphis).
 *   **Fase 2:** Teste de Posicionamento e Defesa (Ex: Damon, forçando a quebra de Postura).
 *   **Fase 3:** Teste de Conhecimento/Habilidade Única (Ex: Cygnus, exigindo resolver um enigma físico enquanto luta).
-````
+`
